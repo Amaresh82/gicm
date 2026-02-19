@@ -1,0 +1,6 @@
+pyodbc
+pandas 
+streamlit
+numpy
+openpyxl
+streamlit-option-menu
